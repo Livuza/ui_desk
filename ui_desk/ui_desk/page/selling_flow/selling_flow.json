@@ -1,0 +1,26 @@
+{
+ "content": null,
+ "creation": "2026-04-21 16:02:16.918160",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2026-04-21 16:06:46.980585",
+ "modified_by": "Administrator",
+ "module": "UI Desk",
+ "name": "selling_flow",
+ "owner": "Administrator",
+ "page_name": "selling_flow",
+ "roles": [
+  {
+   "role": "Accounts User"
+  },
+  {
+   "role": "Accounts Manager"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Selling Flow"
+}

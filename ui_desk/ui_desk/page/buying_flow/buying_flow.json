@@ -1,0 +1,26 @@
+{
+ "content": null,
+ "creation": "2026-04-21 16:01:46.017409",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2026-04-21 16:05:48.908836",
+ "modified_by": "Administrator",
+ "module": "UI Desk",
+ "name": "buying_flow",
+ "owner": "Administrator",
+ "page_name": "buying_flow",
+ "roles": [
+  {
+   "role": "Accounts User"
+  },
+  {
+   "role": "Accounts Manager"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Buying Flow"
+}
